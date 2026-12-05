@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.16.1](https://github.com/froggychips/mcp-skills-vault/compare/v0.16.0...v0.16.1) (2026-12-05)
+
+
+### Documentation
+
+* follow [#149](https://github.com/froggychips/mcp-skills-vault/issues/149) — evidence of 2026-12-05, regenerated registry page ([2b82d66](https://github.com/froggychips/mcp-skills-vault/commit/2b82d664703cc0ae03ca2fcfac58229a6a9d1129))
+* follow [#149](https://github.com/froggychips/mcp-skills-vault/issues/149) — evidence of 2026-12-05, regenerated registry page ([140496d](https://github.com/froggychips/mcp-skills-vault/commit/140496de6ae6a3852626b710e6f35b8cf4a084e9))
+* **security:** 0.16.0 went out unprovenanced too, and is the first with a signed DB ([74c6aeb](https://github.com/froggychips/mcp-skills-vault/commit/74c6aeb7e50cd0e7a4efdfe5cb408cb2ca51b1f4))
+* **security:** 0.16.0 went out unprovenanced, and is the first with a signed DB ([c9728d4](https://github.com/froggychips/mcp-skills-vault/commit/c9728d41a7cebccc702c07a90d98c6c6fd6b7bde))
+
+
+### Tests
+
+* **pre-commit:** run the hook on the system node, not a nodeenv download ([f5fba2f](https://github.com/froggychips/mcp-skills-vault/commit/f5fba2f3f0b5aac4445e82437239251565b7c794))
+* **pre-commit:** run the hook on the system node, not a nodeenv download ([dc961a5](https://github.com/froggychips/mcp-skills-vault/commit/dc961a5944523324f6097c0fc7217c71cf0701c1))
+
 ## [0.16.0](https://github.com/froggychips/mcp-skills-vault/compare/v0.15.2...v0.16.0) (2026-10-01)
 
 
