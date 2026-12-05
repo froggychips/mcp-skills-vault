@@ -44,6 +44,15 @@ function makeHookRepo() {
   for (const p of ['bin', 'package.json', '.pre-commit-hooks.yaml', 'LICENSE', 'README.md']) {
     fs.cpSync(path.join(REPO, p), path.join(dir, p), { recursive: true });
   }
+  // Use the node already on PATH instead of letting nodeenv download "latest".
+  // pre-commit only treats node as `system` when it lives outside $HOME; on the
+  // self-hosted runner setup-node puts it in _work/_tool under $HOME, so
+  // pre-commit fell back to nodeenv, whose "latest" became 27.0.0-alpha and
+  // nodeenv 1.10 cannot parse it ("invalid literal for int(): '0-alpha'").
+  // The hook is what is under test here, not nodeenv's download.
+  const manifest = path.join(dir, '.pre-commit-hooks.yaml');
+  fs.writeFileSync(manifest, fs.readFileSync(manifest, 'utf8').replace(/^(  language: node)$/m, '$1\n  language_version: system'));
+  assert.match(fs.readFileSync(manifest, 'utf8'), /language_version: system/);
   fs.cpSync(path.join(f.root, 'mcp-ecosystem-intelligence'), path.join(dir, 'mcp-ecosystem-intelligence'), { recursive: true });
   f.cleanup();
   fs.rmSync(path.join(dir, 'mcp-ecosystem-intelligence', 'assets', 'tools_database.json.sig'), { force: true });
