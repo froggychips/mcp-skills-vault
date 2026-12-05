@@ -45,7 +45,7 @@ not stored and not a threshold on `health_score`.
 | Experimental | too little is known — a required check never happened, a claim aged out, or the stored evidence is about a different artifact than this entry now installs |
 | Deprecated | do not install — nothing to install, bytes that are not the bytes we verified, or an advisory against this version |
 
-Distribution as of 2026-10-01 (the date of the newest evidence in the DB): **0 Core / 110 Recommended / 1 Experimental / 1 Deprecated**.
+Distribution as of 2026-12-05 (the date of the newest evidence in the DB): **0 Core / 109 Recommended / 1 Experimental / 2 Deprecated**.
 All evidence was refreshed that day. The Deprecated entry is `mcp-server-aws`
 (its pinned release is yanked); the Experimental one is `linear-mcp-server`
 (its repository disagrees with the one npm declares). That is a snapshot, not
@@ -90,20 +90,21 @@ writing "clean". Each dimension has its own shelf life (advisories and
 availability 7 days, a hash 90), overridable with `maxEvidenceAgeDays`;
 evidence past it is `unknown`, never "still verified".
 
-Derived trust: **110 verified / 0 candidate / 2 unverified** as of 2026-10-01.
-The two unverified are the yanked release (`mcp-server-aws`) and the
-repository mismatch (`linear-mcp-server`).
+Derived trust: **109 verified / 0 candidate / 3 unverified** as of 2026-12-05.
+The three unverified are the yanked release (`mcp-server-aws`), the
+repository mismatch (`linear-mcp-server`) and a CRITICAL advisory on the
+pinned release (`mcp-server-kubernetes@3.7.0`, CVE-2026-61459, fixed in 3.9.0).
 
-What the stored evidence says, per dimension (2026-10-01):
+What the stored evidence says, per dimension (2026-12-05):
 
 ```
-availability   present 104, deprecated 4, yanked 1
+availability   present 98, deprecated 10, yanked 1
 artifact       verified 112
 signature      verified 99, absent 1
 provenance     bound 46, absent 54
 source_binding verified 99, unverified 9, mismatch 1
 registry       listed 11, unlisted 101
-advisories     clean 108, advisories-present 1
+advisories     clean 107, vulnerable 1, advisories-present 1
 dependencies   advisories-present 1
 posture        clean 1, weak 3        (Scorecard covers 4 of 112 repositories)
 ```
@@ -122,12 +123,15 @@ statement whose subject digest is this artifact (see
 The offline gate over the whole DB, replayed at that date:
 
 ```text
-$ mcp-vault verify --offline --as-of 2026-10-01T12:00:00Z
+$ mcp-vault verify --offline --as-of 2026-12-05T12:00:00Z
+…
+FAIL  mcp-server-kubernetes@3.7.0 (npm offline pin present for mcp-server-kubernetes)
+        [CVE] stored evidence: advisories: vulnerable (observed 2026-12-05)
 …
 FAIL  mcp-server-aws@1.0.27 (PyPI offline pin present for awslabs.core-mcp-server)
-        [FAIL] stored evidence: availability: yanked (observed 2026-10-01)
+        [FAIL] stored evidence: availability: yanked (observed 2026-12-05)
 …
-112 entries checked — 1 failure(s)
+112 entries checked — 2 failure(s), 7 unverified
 ```
 
 ## Who published it (official registry)
@@ -135,7 +139,7 @@ FAIL  mcp-server-aws@1.0.27 (PyPI offline pin present for awslabs.core-mcp-serve
 The [official MCP registry](https://registry.modelcontextprotocol.io) verifies
 namespace ownership at publish (`io.github.<owner>/…` requires authenticating
 as that account). `mcp-vault identity` cross-checks the DB against it.
-11 entries are listed as of 2026-10-01 and all of them agree; a verified namespace under a
+11 entries are listed as of 2026-12-05 and all of them agree; a verified namespace under a
 different owner would be the finding. Being unlisted is not a finding — listing
 is opt-in.
 

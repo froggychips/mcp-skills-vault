@@ -1,55 +1,8 @@
 {
-  "generated_at": "2026-10-01T06:56:26.837Z",
-  "as_of": "2026-10-01T06:56:26.837Z",
+  "generated_at": "2026-12-05T07:58:39.798Z",
+  "as_of": "2026-12-05T07:58:39.798Z",
   "count": 112,
   "entries": [
-    {
-      "name": "@last9/mcp-server",
-      "category": "ai",
-      "classification": "Recommended",
-      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
-      "trust": "verified",
-      "license": "Apache-2.0",
-      "health_score": 77.99,
-      "est_tools_count": null,
-      "install_cmd": "npx -y @last9/mcp-server@0.7.1",
-      "source_url": "https://github.com/last9/last9-mcp-server",
-      "evidence": {
-        "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
-        },
-        "artifact": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "signature": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "provenance": {
-          "status": "absent",
-          "checked_at": "2026-10-01"
-        },
-        "source_binding": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "registry": {
-          "status": "unlisted",
-          "checked_at": "2026-10-01"
-        },
-        "advisories": {
-          "status": "clean",
-          "checked_at": "2026-10-01"
-        }
-      },
-      "smoke": {
-        "status": "fail",
-        "tools": null,
-        "checked_at": "2026-09-17"
-      }
-    },
     {
       "name": "lsp-mcp-server",
       "category": "ai",
@@ -57,43 +10,90 @@
       "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 73.62,
+      "health_score": 73.8,
       "est_tools_count": null,
       "install_cmd": "npx -y lsp-mcp-server@1.1.17",
       "source_url": "https://github.com/ProfessioneIT/lsp-mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "pass",
         "tools": 29,
+        "checked_at": "2026-09-17"
+      }
+    },
+    {
+      "name": "@last9/mcp-server",
+      "category": "ai",
+      "classification": "Recommended",
+      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
+      "trust": "verified",
+      "license": "Apache-2.0",
+      "health_score": 72.99,
+      "est_tools_count": null,
+      "install_cmd": "npx -y @last9/mcp-server@0.7.1",
+      "source_url": "https://github.com/last9/last9-mcp-server",
+      "evidence": {
+        "availability": {
+          "status": "present",
+          "checked_at": "2026-12-05"
+        },
+        "artifact": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "signature": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "provenance": {
+          "status": "absent",
+          "checked_at": "2026-12-05"
+        },
+        "source_binding": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "registry": {
+          "status": "unlisted",
+          "checked_at": "2026-12-05"
+        },
+        "advisories": {
+          "status": "clean",
+          "checked_at": "2026-12-05"
+        }
+      },
+      "smoke": {
+        "status": "fail",
+        "tools": null,
         "checked_at": "2026-09-17"
       }
     },
@@ -104,90 +104,43 @@
       "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
       "trust": "verified",
       "license": "Unknown",
-      "health_score": 40,
+      "health_score": 30,
       "est_tools_count": null,
       "install_cmd": "npx -y codex-mcp-server@1.4.10",
       "source_url": "https://github.com/tuannvm/codex-mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "pass",
         "tools": 6,
-        "checked_at": "2026-09-17"
-      }
-    },
-    {
-      "name": "@browserstack/mcp-server",
-      "category": "browser",
-      "classification": "Recommended",
-      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH)",
-      "trust": "verified",
-      "license": "AGPL-3.0",
-      "health_score": 80,
-      "est_tools_count": null,
-      "install_cmd": "npx -y @browserstack/mcp-server@1.2.16",
-      "source_url": "https://github.com/browserstack/mcp-server",
-      "evidence": {
-        "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
-        },
-        "artifact": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "signature": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "provenance": {
-          "status": "absent",
-          "checked_at": "2026-10-01"
-        },
-        "source_binding": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "registry": {
-          "status": "unlisted",
-          "checked_at": "2026-10-01"
-        },
-        "advisories": {
-          "status": "clean",
-          "checked_at": "2026-10-01"
-        }
-      },
-      "smoke": {
-        "status": "fail",
-        "tools": null,
         "checked_at": "2026-09-17"
       }
     },
@@ -205,31 +158,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -252,31 +205,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -286,49 +239,49 @@
       }
     },
     {
-      "name": "@agent-infra/mcp-server-browser",
+      "name": "@browserstack/mcp-server",
       "category": "browser",
       "classification": "Recommended",
-      "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
+      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH)",
       "trust": "verified",
-      "license": "Apache-2.0",
+      "license": "AGPL-3.0",
       "health_score": 75,
       "est_tools_count": null,
-      "install_cmd": "npx -y @agent-infra/mcp-server-browser@1.2.29",
-      "source_url": "https://github.com/bytedance/UI-TARS-desktop",
+      "install_cmd": "npx -y @browserstack/mcp-server@1.2.16",
+      "source_url": "https://github.com/browserstack/mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
-        "status": "pass",
-        "tools": 21,
+        "status": "fail",
+        "tools": null,
         "checked_at": "2026-09-17"
       }
     },
@@ -346,31 +299,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "listed",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "advisories-present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -380,49 +333,49 @@
       }
     },
     {
-      "name": "@circleci/mcp-server-circleci",
-      "category": "ci-cd",
+      "name": "@agent-infra/mcp-server-browser",
+      "category": "browser",
       "classification": "Recommended",
       "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
       "trust": "verified",
-      "license": "NOASSERTION",
-      "health_score": 69.73,
+      "license": "Apache-2.0",
+      "health_score": 55,
       "est_tools_count": null,
-      "install_cmd": "npx -y @circleci/mcp-server-circleci@0.15.1",
-      "source_url": "https://github.com/CircleCI-Public/mcp-server-circleci",
+      "install_cmd": "npx -y @agent-infra/mcp-server-browser@1.2.29",
+      "source_url": "https://github.com/bytedance/UI-TARS-desktop",
       "evidence": {
         "availability": {
-          "status": "deprecated",
-          "checked_at": "2026-10-01"
+          "status": "present",
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "pass",
-        "tools": 13,
+        "tools": 21,
         "checked_at": "2026-09-17"
       }
     },
@@ -433,43 +386,90 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 54.91,
+      "health_score": 75.19,
       "est_tools_count": null,
       "install_cmd": "npx -y @daghis/teamcity-mcp@2.12.1",
       "source_url": "https://github.com/Daghis/teamcity-mcp",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "fail",
         "tools": null,
+        "checked_at": "2026-09-17"
+      }
+    },
+    {
+      "name": "@circleci/mcp-server-circleci",
+      "category": "ci-cd",
+      "classification": "Recommended",
+      "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
+      "trust": "verified",
+      "license": "NOASSERTION",
+      "health_score": 49.78,
+      "est_tools_count": null,
+      "install_cmd": "npx -y @circleci/mcp-server-circleci@0.15.1",
+      "source_url": "https://github.com/CircleCI-Public/mcp-server-circleci",
+      "evidence": {
+        "availability": {
+          "status": "deprecated",
+          "checked_at": "2026-12-05"
+        },
+        "artifact": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "signature": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "provenance": {
+          "status": "absent",
+          "checked_at": "2026-12-05"
+        },
+        "source_binding": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "registry": {
+          "status": "unlisted",
+          "checked_at": "2026-12-05"
+        },
+        "advisories": {
+          "status": "clean",
+          "checked_at": "2026-12-05"
+        }
+      },
+      "smoke": {
+        "status": "pass",
+        "tools": 13,
         "checked_at": "2026-09-17"
       }
     },
@@ -480,38 +480,38 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (TIMEOUT, timeout)",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 77.85,
+      "health_score": 78.13,
       "est_tools_count": null,
       "install_cmd": "npx -y @contentful/mcp-server@1.7.19",
       "source_url": "https://github.com/contentful/contentful-mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -527,38 +527,38 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 55,
+      "health_score": 45,
       "est_tools_count": null,
       "install_cmd": "npx -y slack-mcp-server@1.2.3",
       "source_url": "https://github.com/korotovsky/slack-mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -574,38 +574,38 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 137)",
       "trust": "verified",
       "license": "Apache-2.0",
-      "health_score": 80,
+      "health_score": 60,
       "est_tools_count": null,
       "install_cmd": "npx -y @salesforce/mcp@0.30.9",
       "source_url": "https://github.com/salesforcecli/mcp",
       "evidence": {
         "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
+          "status": "deprecated",
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -628,23 +628,23 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "listed",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -667,73 +667,26 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": null
-    },
-    {
-      "name": "mcp-server-neon",
-      "category": "database",
-      "classification": "Recommended",
-      "tier_reason": "did not complete a handshake in a clean sandbox (TIMEOUT, timeout)",
-      "trust": "verified",
-      "license": "MIT",
-      "health_score": 80,
-      "est_tools_count": 29,
-      "install_cmd": "npx -y @neondatabase/mcp-server-neon@0.6.5",
-      "source_url": "https://github.com/neondatabase/mcp-server-neon",
-      "evidence": {
-        "availability": {
-          "status": "deprecated",
-          "checked_at": "2026-10-01"
-        },
-        "artifact": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "signature": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "provenance": {
-          "status": "absent",
-          "checked_at": "2026-10-01"
-        },
-        "source_binding": {
-          "status": "unverified",
-          "checked_at": "2026-10-01"
-        },
-        "registry": {
-          "status": "unlisted",
-          "checked_at": "2026-10-01"
-        },
-        "advisories": {
-          "status": "clean",
-          "checked_at": "2026-10-01"
-        }
-      },
-      "smoke": {
-        "status": "fail",
-        "tools": null,
-        "checked_at": "2026-09-17"
-      }
     },
     {
       "name": "mongodb-mcp-server",
@@ -749,31 +702,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "listed",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -796,31 +749,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -830,44 +783,44 @@
       }
     },
     {
-      "name": "mcp-server-mysql",
+      "name": "mcp-server-neon",
       "category": "database",
       "classification": "Recommended",
-      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
+      "tier_reason": "did not complete a handshake in a clean sandbox (TIMEOUT, timeout)",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 60,
-      "est_tools_count": null,
-      "install_cmd": "npx -y @benborla29/mcp-server-mysql@2.0.8",
-      "source_url": "https://github.com/benborla/mcp-server-mysql",
+      "health_score": 75,
+      "est_tools_count": 29,
+      "install_cmd": "npx -y @neondatabase/mcp-server-neon@0.6.5",
+      "source_url": "https://github.com/neondatabase/mcp-server-neon",
       "evidence": {
         "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
+          "status": "deprecated",
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "unverified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -883,30 +836,77 @@
       "tier_reason": "will not start without network access",
       "trust": "verified",
       "license": "Apache-2.0",
-      "health_score": 60,
+      "health_score": 50,
       "est_tools_count": 8,
       "install_cmd": "uvx supabase-mcp-server==0.4",
       "source_url": "https://github.com/alexander-zuev/supabase-mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
+        }
+      },
+      "smoke": {
+        "status": "fail",
+        "tools": null,
+        "checked_at": "2026-09-17"
+      }
+    },
+    {
+      "name": "mcp-server-mysql",
+      "category": "database",
+      "classification": "Recommended",
+      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
+      "trust": "verified",
+      "license": "MIT",
+      "health_score": 45,
+      "est_tools_count": null,
+      "install_cmd": "npx -y @benborla29/mcp-server-mysql@2.0.8",
+      "source_url": "https://github.com/benborla/mcp-server-mysql",
+      "evidence": {
+        "availability": {
+          "status": "present",
+          "checked_at": "2026-12-05"
+        },
+        "artifact": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "signature": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "provenance": {
+          "status": "absent",
+          "checked_at": "2026-12-05"
+        },
+        "source_binding": {
+          "status": "unverified",
+          "checked_at": "2026-12-05"
+        },
+        "registry": {
+          "status": "unlisted",
+          "checked_at": "2026-12-05"
+        },
+        "advisories": {
+          "status": "clean",
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -922,38 +922,38 @@
       "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 75,
+      "health_score": 80,
       "est_tools_count": 18,
       "install_cmd": "npx -y @modelcontextprotocol/server-everything@2026.1.26",
       "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/everything",
       "evidence": {
         "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
+          "status": "deprecated",
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -976,31 +976,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1023,31 +1023,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1070,31 +1070,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1117,23 +1117,23 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "unverified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1149,38 +1149,38 @@
       "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 75,
+      "health_score": 55,
       "est_tools_count": 22,
       "install_cmd": "npx -y @notionhq/notion-mcp-server@2.2.1",
       "source_url": "https://github.com/makenotion/notion-mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1196,38 +1196,38 @@
       "tier_reason": "the launch command takes an argument you have to supply",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 75,
+      "health_score": 80,
       "est_tools_count": 10,
       "install_cmd": "npx -y @modelcontextprotocol/server-filesystem@2026.1.14 <path>",
       "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
       "evidence": {
         "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
+          "status": "deprecated",
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1250,31 +1250,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1290,30 +1290,30 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 75,
+      "health_score": 80,
       "est_tools_count": 1,
       "install_cmd": "uvx mcp-server-fetch==2025.4.7",
       "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "unverified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1336,31 +1336,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1372,9 +1372,9 @@
     {
       "name": "mcp-server-kubernetes",
       "category": "infra",
-      "classification": "Recommended",
-      "tier_reason": "did not complete a handshake in a clean sandbox (TIMEOUT, timeout)",
-      "trust": "verified",
+      "classification": "Deprecated",
+      "tier_reason": "advisories: vulnerable (as of 2026-12-05)",
+      "trust": "unverified",
       "license": "MIT",
       "health_score": 80,
       "est_tools_count": 24,
@@ -1383,36 +1383,63 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
-          "status": "clean",
-          "checked_at": "2026-10-01"
+          "status": "vulnerable",
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "fail",
         "tools": null,
+        "checked_at": "2026-09-17"
+      }
+    },
+    {
+      "name": "terraform-mcp-server",
+      "category": "infra",
+      "classification": "Recommended",
+      "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
+      "trust": "verified",
+      "license": "MPL-2.0",
+      "health_score": 80,
+      "est_tools_count": null,
+      "install_cmd": "docker run -i --rm --cap-drop ALL --security-opt no-new-privileges hashicorp/terraform-mcp-server@sha256:423a6b8e2ee06affcf090892f40c86469caba45fd2448ffa8ca5d717a174f7d5",
+      "source_url": "https://github.com/hashicorp/terraform-mcp-server",
+      "evidence": {
+        "artifact": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "registry": {
+          "status": "unlisted",
+          "checked_at": "2026-12-05"
+        }
+      },
+      "smoke": {
+        "status": "pass",
+        "tools": 9,
         "checked_at": "2026-09-17"
       }
     },
@@ -1430,83 +1457,36 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "fail",
         "tools": null,
-        "checked_at": "2026-09-17"
-      }
-    },
-    {
-      "name": "@google-cloud/observability-mcp",
-      "category": "infra",
-      "classification": "Recommended",
-      "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
-      "trust": "verified",
-      "license": "Apache-2.0",
-      "health_score": 75,
-      "est_tools_count": null,
-      "install_cmd": "npx -y @google-cloud/observability-mcp@0.2.3",
-      "source_url": "https://github.com/googleapis/gcloud-mcp",
-      "evidence": {
-        "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
-        },
-        "artifact": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "signature": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "provenance": {
-          "status": "absent",
-          "checked_at": "2026-10-01"
-        },
-        "source_binding": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "registry": {
-          "status": "unlisted",
-          "checked_at": "2026-10-01"
-        },
-        "advisories": {
-          "status": "clean",
-          "checked_at": "2026-10-01"
-        }
-      },
-      "smoke": {
-        "status": "pass",
-        "tools": 13,
         "checked_at": "2026-09-17"
       }
     },
@@ -1524,31 +1504,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "listed",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1561,7 +1541,7 @@
       "name": "mcp-server-aws",
       "category": "infra",
       "classification": "Deprecated",
-      "tier_reason": "availability: yanked (as of 2026-10-01)",
+      "tier_reason": "availability: yanked (as of 2026-12-05)",
       "trust": "unverified",
       "license": "Apache-2.0",
       "health_score": 75,
@@ -1571,32 +1551,79 @@
       "evidence": {
         "availability": {
           "status": "yanked",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "repository_posture": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "fail",
         "tools": null,
+        "checked_at": "2026-09-17"
+      }
+    },
+    {
+      "name": "@google-cloud/observability-mcp",
+      "category": "infra",
+      "classification": "Recommended",
+      "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
+      "trust": "verified",
+      "license": "Apache-2.0",
+      "health_score": 55,
+      "est_tools_count": null,
+      "install_cmd": "npx -y @google-cloud/observability-mcp@0.2.3",
+      "source_url": "https://github.com/googleapis/gcloud-mcp",
+      "evidence": {
+        "availability": {
+          "status": "present",
+          "checked_at": "2026-12-05"
+        },
+        "artifact": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "signature": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "provenance": {
+          "status": "absent",
+          "checked_at": "2026-12-05"
+        },
+        "source_binding": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "registry": {
+          "status": "unlisted",
+          "checked_at": "2026-12-05"
+        },
+        "advisories": {
+          "status": "clean",
+          "checked_at": "2026-12-05"
+        }
+      },
+      "smoke": {
+        "status": "pass",
+        "tools": 13,
         "checked_at": "2026-09-17"
       }
     },
@@ -1607,70 +1634,43 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH)",
       "trust": "verified",
       "license": "Apache-2.0",
-      "health_score": 75,
+      "health_score": 55,
       "est_tools_count": 5,
       "install_cmd": "npx -y @cloudflare/mcp-server-cloudflare@0.2.0",
       "source_url": "https://github.com/cloudflare/mcp-server-cloudflare",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "unverified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "fail",
         "tools": null,
-        "checked_at": "2026-09-17"
-      }
-    },
-    {
-      "name": "terraform-mcp-server",
-      "category": "infra",
-      "classification": "Recommended",
-      "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
-      "trust": "verified",
-      "license": "MPL-2.0",
-      "health_score": 75,
-      "est_tools_count": null,
-      "install_cmd": "docker run -i --rm --cap-drop ALL --security-opt no-new-privileges hashicorp/terraform-mcp-server@sha256:423a6b8e2ee06affcf090892f40c86469caba45fd2448ffa8ca5d717a174f7d5",
-      "source_url": "https://github.com/hashicorp/terraform-mcp-server",
-      "evidence": {
-        "artifact": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "registry": {
-          "status": "unlisted",
-          "checked_at": "2026-10-01"
-        }
-      },
-      "smoke": {
-        "status": "pass",
-        "tools": 9,
         "checked_at": "2026-09-17"
       }
     },
@@ -1688,31 +1688,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1728,38 +1728,38 @@
       "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 75,
+      "health_score": 80,
       "est_tools_count": 9,
       "install_cmd": "npx -y @modelcontextprotocol/server-memory@2026.1.26",
       "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
       "evidence": {
         "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
+          "status": "deprecated",
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1782,31 +1782,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "unverified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1822,38 +1822,38 @@
       "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 60,
+      "health_score": 80,
       "est_tools_count": null,
       "install_cmd": "npx -y ios-simulator-mcp@1.6.0",
       "source_url": "https://github.com/joshuayoes/ios-simulator-mcp",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1876,31 +1876,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1923,31 +1923,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -1963,38 +1963,38 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 60,
+      "health_score": 50,
       "est_tools_count": null,
       "install_cmd": "npx -y @dynatrace-oss/dynatrace-mcp-server@2.1.1",
       "source_url": "https://github.com/dynatrace-oss/dynatrace-mcp",
       "evidence": {
         "availability": {
           "status": "deprecated",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2017,31 +2017,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2064,31 +2064,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2104,38 +2104,38 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 75,
+      "health_score": 80,
       "est_tools_count": 25,
       "install_cmd": "npx -y @stripe/mcp@0.3.3",
       "source_url": "https://github.com/stripe/ai",
       "evidence": {
         "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
+          "status": "deprecated",
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2158,31 +2158,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "unverified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2205,81 +2205,34 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "dependencies": {
           "status": "advisories-present",
-          "checked_at": "2026-10-01"
-        }
-      },
-      "smoke": {
-        "status": "fail",
-        "tools": null,
-        "checked_at": "2026-09-17"
-      }
-    },
-    {
-      "name": "@roychri/mcp-server-asana",
-      "category": "pm",
-      "classification": "Recommended",
-      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
-      "trust": "verified",
-      "license": "MIT",
-      "health_score": 50,
-      "est_tools_count": null,
-      "install_cmd": "npx -y @roychri/mcp-server-asana@1.8.0",
-      "source_url": "https://github.com/roychri/mcp-server-asana",
-      "evidence": {
-        "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
-        },
-        "artifact": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "signature": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "provenance": {
-          "status": "absent",
-          "checked_at": "2026-10-01"
-        },
-        "source_binding": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "registry": {
-          "status": "unlisted",
-          "checked_at": "2026-10-01"
-        },
-        "advisories": {
-          "status": "clean",
           "checked_at": "2026-10-01"
         }
       },
@@ -2303,31 +2256,78 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
+        }
+      },
+      "smoke": {
+        "status": "fail",
+        "tools": null,
+        "checked_at": "2026-09-17"
+      }
+    },
+    {
+      "name": "@roychri/mcp-server-asana",
+      "category": "pm",
+      "classification": "Recommended",
+      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
+      "trust": "verified",
+      "license": "MIT",
+      "health_score": 40,
+      "est_tools_count": null,
+      "install_cmd": "npx -y @roychri/mcp-server-asana@1.8.0",
+      "source_url": "https://github.com/roychri/mcp-server-asana",
+      "evidence": {
+        "availability": {
+          "status": "present",
+          "checked_at": "2026-12-05"
+        },
+        "artifact": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "signature": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "provenance": {
+          "status": "absent",
+          "checked_at": "2026-12-05"
+        },
+        "source_binding": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "registry": {
+          "status": "unlisted",
+          "checked_at": "2026-12-05"
+        },
+        "advisories": {
+          "status": "clean",
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2340,7 +2340,7 @@
       "name": "linear-mcp-server",
       "category": "pm",
       "classification": "Experimental",
-      "tier_reason": "source_binding: mismatch (as of 2026-10-01)",
+      "tier_reason": "source_binding: mismatch (as of 2026-12-05)",
       "trust": "unverified",
       "license": "MIT",
       "health_score": 40,
@@ -2350,31 +2350,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "mismatch",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2390,38 +2390,38 @@
       "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 75,
+      "health_score": 80,
       "est_tools_count": 1,
       "install_cmd": "npx -y @modelcontextprotocol/server-sequential-thinking@2025.12.18",
       "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
       "evidence": {
         "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
+          "status": "deprecated",
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2444,31 +2444,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2478,41 +2478,143 @@
       }
     },
     {
-      "name": "duckduckgo-mcp-server",
+      "name": "brave-search-mcp",
       "category": "search",
       "classification": "Recommended",
-      "tier_reason": "will not start without network access",
+      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
-      "license": "MIT",
+      "license": "GPL-3.0-or-later",
       "health_score": 80,
-      "est_tools_count": 2,
-      "install_cmd": "uvx duckduckgo-mcp-server==0.4.0",
-      "source_url": "https://github.com/nickclyde/duckduckgo-mcp-server",
+      "est_tools_count": 3,
+      "install_cmd": "npx -y brave-search-mcp@2.1.0",
+      "source_url": "https://github.com/mikechao/brave-search-mcp",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
+        },
+        "signature": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "provenance": {
+          "status": "bound",
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "fail",
         "tools": null,
+        "checked_at": "2026-09-17"
+      }
+    },
+    {
+      "name": "clinicaltrialsgov-mcp-server",
+      "category": "search",
+      "classification": "Recommended",
+      "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
+      "trust": "verified",
+      "license": "Apache-2.0",
+      "health_score": 80,
+      "est_tools_count": null,
+      "install_cmd": "npx -y clinicaltrialsgov-mcp-server@2.4.7",
+      "source_url": "https://github.com/cyanheads/clinicaltrialsgov-mcp-server",
+      "evidence": {
+        "availability": {
+          "status": "present",
+          "checked_at": "2026-12-05"
+        },
+        "artifact": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "signature": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "provenance": {
+          "status": "absent",
+          "checked_at": "2026-12-05"
+        },
+        "source_binding": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "registry": {
+          "status": "listed",
+          "checked_at": "2026-12-05"
+        },
+        "advisories": {
+          "status": "clean",
+          "checked_at": "2026-12-05"
+        }
+      },
+      "smoke": {
+        "status": "pass",
+        "tools": 7,
+        "checked_at": "2026-09-17"
+      }
+    },
+    {
+      "name": "exa-mcp-server",
+      "category": "search",
+      "classification": "Recommended",
+      "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
+      "trust": "verified",
+      "license": "MIT",
+      "health_score": 80,
+      "est_tools_count": 5,
+      "install_cmd": "npx -y exa-mcp-server@3.2.1",
+      "source_url": "https://github.com/exa-labs/exa-mcp-server",
+      "evidence": {
+        "availability": {
+          "status": "present",
+          "checked_at": "2026-12-05"
+        },
+        "artifact": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "signature": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "provenance": {
+          "status": "absent",
+          "checked_at": "2026-12-05"
+        },
+        "source_binding": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "registry": {
+          "status": "unlisted",
+          "checked_at": "2026-12-05"
+        },
+        "advisories": {
+          "status": "clean",
+          "checked_at": "2026-12-05"
+        }
+      },
+      "smoke": {
+        "status": "pass",
+        "tools": 2,
         "checked_at": "2026-09-17"
       }
     },
@@ -2530,130 +2632,36 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "listed",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "fail",
         "tools": null,
-        "checked_at": "2026-09-17"
-      }
-    },
-    {
-      "name": "clinicaltrialsgov-mcp-server",
-      "category": "search",
-      "classification": "Recommended",
-      "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
-      "trust": "verified",
-      "license": "Apache-2.0",
-      "health_score": 79.87,
-      "est_tools_count": null,
-      "install_cmd": "npx -y clinicaltrialsgov-mcp-server@2.4.7",
-      "source_url": "https://github.com/cyanheads/clinicaltrialsgov-mcp-server",
-      "evidence": {
-        "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
-        },
-        "artifact": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "signature": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "provenance": {
-          "status": "absent",
-          "checked_at": "2026-10-01"
-        },
-        "source_binding": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "registry": {
-          "status": "listed",
-          "checked_at": "2026-10-01"
-        },
-        "advisories": {
-          "status": "clean",
-          "checked_at": "2026-10-01"
-        }
-      },
-      "smoke": {
-        "status": "pass",
-        "tools": 7,
-        "checked_at": "2026-09-17"
-      }
-    },
-    {
-      "name": "exa-mcp-server",
-      "category": "search",
-      "classification": "Recommended",
-      "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
-      "trust": "verified",
-      "license": "MIT",
-      "health_score": 75,
-      "est_tools_count": 5,
-      "install_cmd": "npx -y exa-mcp-server@3.2.1",
-      "source_url": "https://github.com/exa-labs/exa-mcp-server",
-      "evidence": {
-        "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
-        },
-        "artifact": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "signature": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "provenance": {
-          "status": "absent",
-          "checked_at": "2026-10-01"
-        },
-        "source_binding": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "registry": {
-          "status": "unlisted",
-          "checked_at": "2026-10-01"
-        },
-        "advisories": {
-          "status": "clean",
-          "checked_at": "2026-10-01"
-        }
-      },
-      "smoke": {
-        "status": "pass",
-        "tools": 2,
         "checked_at": "2026-09-17"
       }
     },
@@ -2671,31 +2679,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "listed",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2718,31 +2726,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2752,44 +2760,36 @@
       }
     },
     {
-      "name": "brave-search-mcp",
+      "name": "duckduckgo-mcp-server",
       "category": "search",
       "classification": "Recommended",
-      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
+      "tier_reason": "will not start without network access",
       "trust": "verified",
-      "license": "GPL-3.0-or-later",
+      "license": "MIT",
       "health_score": 50,
-      "est_tools_count": 3,
-      "install_cmd": "npx -y brave-search-mcp@2.1.0",
-      "source_url": "https://github.com/mikechao/brave-search-mcp",
+      "est_tools_count": 2,
+      "install_cmd": "uvx duckduckgo-mcp-server==0.4.0",
+      "source_url": "https://github.com/nickclyde/duckduckgo-mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "signature": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "provenance": {
-          "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2805,18 +2805,18 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 37.56,
+      "health_score": 37.78,
       "est_tools_count": null,
       "install_cmd": "docker run -i --rm --cap-drop ALL --security-opt no-new-privileges ghcr.io/tuannvm/kafka-mcp-server@sha256:3ac9f77f81933b2be290fefc3d6e069f74751a4ac5c17ce1d0ab120f196ca9ac",
       "source_url": "https://github.com/tuannvm/kafka-mcp-server",
       "evidence": {
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2839,31 +2839,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2886,31 +2886,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2926,38 +2926,38 @@
       "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 75.19,
+      "health_score": 75.8,
       "est_tools_count": null,
       "install_cmd": "npx -y @qase/mcp-server@1.1.7",
       "source_url": "https://github.com/qase-tms/qase-mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -2980,31 +2980,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -3027,31 +3027,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -3074,83 +3074,36 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "pass",
         "tools": 7,
-        "checked_at": "2026-09-17"
-      }
-    },
-    {
-      "name": "@instantdb/mcp",
-      "category": "utility",
-      "classification": "Recommended",
-      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
-      "trust": "verified",
-      "license": "Apache-2.0",
-      "health_score": 80,
-      "est_tools_count": null,
-      "install_cmd": "npx -y @instantdb/mcp@1.0.32",
-      "source_url": "https://github.com/instantdb/instant",
-      "evidence": {
-        "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
-        },
-        "artifact": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "signature": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "provenance": {
-          "status": "bound",
-          "checked_at": "2026-10-01"
-        },
-        "source_binding": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "registry": {
-          "status": "unlisted",
-          "checked_at": "2026-10-01"
-        },
-        "advisories": {
-          "status": "clean",
-          "checked_at": "2026-10-01"
-        }
-      },
-      "smoke": {
-        "status": "fail",
-        "tools": null,
         "checked_at": "2026-09-17"
       }
     },
@@ -3168,31 +3121,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -3215,31 +3168,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -3262,31 +3215,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -3309,31 +3262,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -3356,31 +3309,78 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
+        }
+      },
+      "smoke": {
+        "status": "fail",
+        "tools": null,
+        "checked_at": "2026-09-17"
+      }
+    },
+    {
+      "name": "@translated/lara-mcp",
+      "category": "utility",
+      "classification": "Recommended",
+      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
+      "trust": "verified",
+      "license": "MIT",
+      "health_score": 80,
+      "est_tools_count": null,
+      "install_cmd": "npx -y @translated/lara-mcp@1.0.2",
+      "source_url": "https://github.com/translated/lara-mcp",
+      "evidence": {
+        "availability": {
+          "status": "present",
+          "checked_at": "2026-12-05"
+        },
+        "artifact": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "signature": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "provenance": {
+          "status": "absent",
+          "checked_at": "2026-12-05"
+        },
+        "source_binding": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "registry": {
+          "status": "unlisted",
+          "checked_at": "2026-12-05"
+        },
+        "advisories": {
+          "status": "clean",
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -3403,36 +3403,83 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "pass",
         "tools": 10,
+        "checked_at": "2026-09-17"
+      }
+    },
+    {
+      "name": "@vibeframe/mcp-server",
+      "category": "utility",
+      "classification": "Recommended",
+      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 137)",
+      "trust": "verified",
+      "license": "MIT",
+      "health_score": 80,
+      "est_tools_count": null,
+      "install_cmd": "npx -y @vibeframe/mcp-server@0.104.3",
+      "source_url": "https://github.com/vericontext/vibeframe",
+      "evidence": {
+        "availability": {
+          "status": "present",
+          "checked_at": "2026-12-05"
+        },
+        "artifact": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "signature": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "provenance": {
+          "status": "absent",
+          "checked_at": "2026-12-05"
+        },
+        "source_binding": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "registry": {
+          "status": "unlisted",
+          "checked_at": "2026-12-05"
+        },
+        "advisories": {
+          "status": "clean",
+          "checked_at": "2026-12-05"
+        }
+      },
+      "smoke": {
+        "status": "fail",
+        "tools": null,
         "checked_at": "2026-09-17"
       }
     },
@@ -3450,31 +3497,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -3497,31 +3544,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "listed",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -3544,36 +3591,75 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "listed",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "pass",
         "tools": 4,
+        "checked_at": "2026-09-17"
+      }
+    },
+    {
+      "name": "mcp-server-time",
+      "category": "utility",
+      "classification": "Recommended",
+      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
+      "trust": "verified",
+      "license": "MIT",
+      "health_score": 80,
+      "est_tools_count": 2,
+      "install_cmd": "uvx mcp-server-time==2026.1.26",
+      "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/time",
+      "evidence": {
+        "availability": {
+          "status": "present",
+          "checked_at": "2026-12-05"
+        },
+        "artifact": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "source_binding": {
+          "status": "unverified",
+          "checked_at": "2026-12-05"
+        },
+        "registry": {
+          "status": "unlisted",
+          "checked_at": "2026-12-05"
+        },
+        "advisories": {
+          "status": "clean",
+          "checked_at": "2026-12-05"
+        }
+      },
+      "smoke": {
+        "status": "fail",
+        "tools": null,
         "checked_at": "2026-09-17"
       }
     },
@@ -3591,31 +3677,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -3638,130 +3724,36 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "listed",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "pass",
         "tools": 13,
-        "checked_at": "2026-09-17"
-      }
-    },
-    {
-      "name": "@translated/lara-mcp",
-      "category": "utility",
-      "classification": "Recommended",
-      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
-      "trust": "verified",
-      "license": "MIT",
-      "health_score": 79.91,
-      "est_tools_count": null,
-      "install_cmd": "npx -y @translated/lara-mcp@1.0.2",
-      "source_url": "https://github.com/translated/lara-mcp",
-      "evidence": {
-        "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
-        },
-        "artifact": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "signature": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "provenance": {
-          "status": "absent",
-          "checked_at": "2026-10-01"
-        },
-        "source_binding": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "registry": {
-          "status": "unlisted",
-          "checked_at": "2026-10-01"
-        },
-        "advisories": {
-          "status": "clean",
-          "checked_at": "2026-10-01"
-        }
-      },
-      "smoke": {
-        "status": "fail",
-        "tools": null,
-        "checked_at": "2026-09-17"
-      }
-    },
-    {
-      "name": "@alchemy/mcp-server",
-      "category": "utility",
-      "classification": "Recommended",
-      "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
-      "trust": "verified",
-      "license": "MIT",
-      "health_score": 79.49,
-      "est_tools_count": null,
-      "install_cmd": "npx -y @alchemy/mcp-server@0.3.0",
-      "source_url": "https://github.com/alchemyplatform/alchemy-mcp-server",
-      "evidence": {
-        "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
-        },
-        "artifact": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "signature": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "provenance": {
-          "status": "bound",
-          "checked_at": "2026-10-01"
-        },
-        "source_binding": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "registry": {
-          "status": "unlisted",
-          "checked_at": "2026-10-01"
-        },
-        "advisories": {
-          "status": "clean",
-          "checked_at": "2026-10-01"
-        }
-      },
-      "smoke": {
-        "status": "pass",
-        "tools": 97,
         "checked_at": "2026-09-17"
       }
     },
@@ -3772,38 +3764,38 @@
       "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
       "trust": "verified",
       "license": "Apache-2.0",
-      "health_score": 79.24,
+      "health_score": 79.49,
       "est_tools_count": null,
       "install_cmd": "npx -y @tocharianou/mcp-server-kibana@0.8.0",
       "source_url": "https://github.com/TocharianOU/mcp-server-kibana",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -3819,38 +3811,38 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
       "license": "Apache-2.0",
-      "health_score": 79.14,
+      "health_score": 79.24,
       "est_tools_count": null,
       "install_cmd": "npx -y @heroku/mcp-server@1.2.2",
       "source_url": "https://github.com/heroku/heroku-mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -3873,35 +3865,35 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "repository_posture": {
           "status": "weak",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -3917,38 +3909,38 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 78.2,
+      "health_score": 78.33,
       "est_tools_count": null,
       "install_cmd": "npx -y @renseiai/agentfactory-mcp-server@0.9.0",
       "source_url": "https://github.com/RenseiAI/agentfactory",
       "evidence": {
         "availability": {
           "status": "deprecated",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -3964,85 +3956,38 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 77.99,
+      "health_score": 77.92,
       "est_tools_count": null,
       "install_cmd": "npx -y @esaio/esa-mcp-server@0.7.5",
       "source_url": "https://github.com/esaio/esa-mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
-        }
-      },
-      "smoke": {
-        "status": "fail",
-        "tools": null,
-        "checked_at": "2026-09-17"
-      }
-    },
-    {
-      "name": "@upstash/mcp-server",
-      "category": "utility",
-      "classification": "Recommended",
-      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
-      "trust": "verified",
-      "license": "MIT",
-      "health_score": 77.78,
-      "est_tools_count": null,
-      "install_cmd": "npx -y @upstash/mcp-server@0.2.3",
-      "source_url": "https://github.com/upstash/mcp-server",
-      "evidence": {
-        "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
-        },
-        "artifact": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "signature": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "provenance": {
-          "status": "bound",
-          "checked_at": "2026-10-01"
-        },
-        "source_binding": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "registry": {
-          "status": "unlisted",
-          "checked_at": "2026-10-01"
-        },
-        "advisories": {
-          "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4058,38 +4003,85 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
       "license": "Apache-2.0",
-      "health_score": 77.63,
+      "health_score": 77.85,
       "est_tools_count": null,
       "install_cmd": "npx -y @kintone/mcp-server@1.3.12",
       "source_url": "https://github.com/kintone/mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
+        }
+      },
+      "smoke": {
+        "status": "fail",
+        "tools": null,
+        "checked_at": "2026-09-17"
+      }
+    },
+    {
+      "name": "@upstash/mcp-server",
+      "category": "utility",
+      "classification": "Recommended",
+      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
+      "trust": "verified",
+      "license": "MIT",
+      "health_score": 77.85,
+      "est_tools_count": null,
+      "install_cmd": "npx -y @upstash/mcp-server@0.2.3",
+      "source_url": "https://github.com/upstash/mcp-server",
+      "evidence": {
+        "availability": {
+          "status": "present",
+          "checked_at": "2026-12-05"
+        },
+        "artifact": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "signature": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "provenance": {
+          "status": "bound",
+          "checked_at": "2026-12-05"
+        },
+        "source_binding": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "registry": {
+          "status": "unlisted",
+          "checked_at": "2026-12-05"
+        },
+        "advisories": {
+          "status": "clean",
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4105,38 +4097,38 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 77.63,
+      "health_score": 77.71,
       "est_tools_count": null,
       "install_cmd": "npx -y @vapi-ai/mcp-server@0.0.9",
       "source_url": "https://github.com/VapiAI/mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4152,43 +4144,90 @@
       "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
       "trust": "verified",
       "license": "Apache-2.0",
-      "health_score": 76.43,
+      "health_score": 76.81,
       "est_tools_count": null,
       "install_cmd": "npx -y @contextlint/mcp-server@1.1.1",
       "source_url": "https://github.com/nozomi-koborinai/contextlint",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "pass",
         "tools": 6,
+        "checked_at": "2026-09-17"
+      }
+    },
+    {
+      "name": "@tankpkg/mcp-server",
+      "category": "utility",
+      "classification": "Recommended",
+      "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
+      "trust": "verified",
+      "license": "MIT",
+      "health_score": 76.02,
+      "est_tools_count": null,
+      "install_cmd": "npx -y @tankpkg/mcp-server@0.15.7",
+      "source_url": "https://github.com/tankpkg/tank",
+      "evidence": {
+        "availability": {
+          "status": "present",
+          "checked_at": "2026-12-05"
+        },
+        "artifact": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "signature": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "provenance": {
+          "status": "absent",
+          "checked_at": "2026-12-05"
+        },
+        "source_binding": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "registry": {
+          "status": "unlisted",
+          "checked_at": "2026-12-05"
+        },
+        "advisories": {
+          "status": "clean",
+          "checked_at": "2026-12-05"
+        }
+      },
+      "smoke": {
+        "status": "pass",
+        "tools": 17,
         "checked_at": "2026-09-17"
       }
     },
@@ -4206,35 +4245,35 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "repository_posture": {
           "status": "weak",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4257,31 +4296,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4304,35 +4343,35 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "repository_posture": {
           "status": "weak",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4355,31 +4394,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4389,36 +4428,44 @@
       }
     },
     {
-      "name": "mcp-server-time",
+      "name": "argocd-mcp",
       "category": "utility",
       "classification": "Recommended",
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "health_score": 75,
-      "est_tools_count": 2,
-      "install_cmd": "uvx mcp-server-time==2026.1.26",
-      "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/time",
+      "est_tools_count": null,
+      "install_cmd": "npx -y argocd-mcp@0.7.0",
+      "source_url": "https://github.com/argoproj-labs/mcp-for-argocd",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
+        },
+        "signature": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "provenance": {
+          "status": "bound",
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
-          "status": "unverified",
-          "checked_at": "2026-10-01"
+          "status": "verified",
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4434,38 +4481,38 @@
       "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 73.8,
+      "health_score": 74.31,
       "est_tools_count": null,
       "install_cmd": "npx -y @growthbook/mcp@1.8.1",
       "source_url": "https://github.com/growthbook/growthbook-mcp",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4481,38 +4528,38 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
       "license": "Apache-2.0",
-      "health_score": 73.22,
+      "health_score": 73.62,
       "est_tools_count": null,
       "install_cmd": "npx -y @currents/mcp@2.2.18",
       "source_url": "https://github.com/currents-dev/currents-mcp",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4528,38 +4575,38 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (TIMEOUT, timeout)",
       "trust": "verified",
       "license": "ISC",
-      "health_score": 70.19,
+      "health_score": 70.56,
       "est_tools_count": null,
       "install_cmd": "npx -y @memberjunction/ai-mcp-server@5.34.0",
       "source_url": "https://github.com/MemberJunction/MJ",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4575,38 +4622,38 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 137)",
       "trust": "verified",
       "license": "Elastic-2.0",
-      "health_score": 68.92,
+      "health_score": 68.98,
       "est_tools_count": null,
       "install_cmd": "npx -y @skillsmith/mcp-server@0.5.1",
       "source_url": "https://github.com/smith-horn/skillsmith",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4616,44 +4663,44 @@
       }
     },
     {
-      "name": "@vibeframe/mcp-server",
+      "name": "@instantdb/mcp",
       "category": "utility",
       "classification": "Recommended",
-      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 137)",
+      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "health_score": 60,
       "est_tools_count": null,
-      "install_cmd": "npx -y @vibeframe/mcp-server@0.104.3",
-      "source_url": "https://github.com/vericontext/vibeframe",
+      "install_cmd": "npx -y @instantdb/mcp@1.0.32",
+      "source_url": "https://github.com/instantdb/instant",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
-          "status": "absent",
-          "checked_at": "2026-10-01"
+          "status": "bound",
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4676,31 +4723,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4710,143 +4757,49 @@
       }
     },
     {
-      "name": "@tankpkg/mcp-server",
+      "name": "@alchemy/mcp-server",
       "category": "utility",
       "classification": "Recommended",
       "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 56.02,
+      "health_score": 59.49,
       "est_tools_count": null,
-      "install_cmd": "npx -y @tankpkg/mcp-server@0.15.7",
-      "source_url": "https://github.com/tankpkg/tank",
+      "install_cmd": "npx -y @alchemy/mcp-server@0.3.0",
+      "source_url": "https://github.com/alchemyplatform/alchemy-mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "provenance": {
-          "status": "absent",
-          "checked_at": "2026-10-01"
-        },
-        "source_binding": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "registry": {
-          "status": "unlisted",
-          "checked_at": "2026-10-01"
-        },
-        "advisories": {
-          "status": "clean",
-          "checked_at": "2026-10-01"
-        }
-      },
-      "smoke": {
-        "status": "pass",
-        "tools": 17,
-        "checked_at": "2026-09-17"
-      }
-    },
-    {
-      "name": "argocd-mcp",
-      "category": "utility",
-      "classification": "Recommended",
-      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
-      "trust": "verified",
-      "license": "Apache-2.0",
-      "health_score": 55,
-      "est_tools_count": null,
-      "install_cmd": "npx -y argocd-mcp@0.7.0",
-      "source_url": "https://github.com/argoproj-labs/mcp-for-argocd",
-      "evidence": {
-        "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
-        },
-        "artifact": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "signature": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
-        }
-      },
-      "smoke": {
-        "status": "fail",
-        "tools": null,
-        "checked_at": "2026-09-17"
-      }
-    },
-    {
-      "name": "@cyanheads/git-mcp-server",
-      "category": "vcs",
-      "classification": "Recommended",
-      "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
-      "trust": "verified",
-      "license": "Apache-2.0",
-      "health_score": 80,
-      "est_tools_count": null,
-      "install_cmd": "npx -y @cyanheads/git-mcp-server@2.15.1",
-      "source_url": "https://github.com/cyanheads/git-mcp-server",
-      "evidence": {
-        "availability": {
-          "status": "present",
-          "checked_at": "2026-10-01"
-        },
-        "artifact": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "signature": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "provenance": {
-          "status": "absent",
-          "checked_at": "2026-10-01"
-        },
-        "source_binding": {
-          "status": "verified",
-          "checked_at": "2026-10-01"
-        },
-        "registry": {
-          "status": "unlisted",
-          "checked_at": "2026-10-01"
-        },
-        "advisories": {
-          "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
         "status": "pass",
-        "tools": 28,
+        "tools": 97,
         "checked_at": "2026-09-17"
       }
     },
@@ -4864,31 +4817,70 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
+        }
+      },
+      "smoke": {
+        "status": "fail",
+        "tools": null,
+        "checked_at": "2026-09-17"
+      }
+    },
+    {
+      "name": "mcp-server-git",
+      "category": "vcs",
+      "classification": "Recommended",
+      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
+      "trust": "verified",
+      "license": "MIT",
+      "health_score": 80,
+      "est_tools_count": 9,
+      "install_cmd": "uvx mcp-server-git==2026.1.14",
+      "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+      "evidence": {
+        "availability": {
+          "status": "present",
+          "checked_at": "2026-12-05"
+        },
+        "artifact": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "source_binding": {
+          "status": "unverified",
+          "checked_at": "2026-12-05"
+        },
+        "registry": {
+          "status": "unlisted",
+          "checked_at": "2026-12-05"
+        },
+        "advisories": {
+          "status": "clean",
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4911,11 +4903,11 @@
       "evidence": {
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -4925,41 +4917,49 @@
       }
     },
     {
-      "name": "mcp-server-git",
+      "name": "@cyanheads/git-mcp-server",
       "category": "vcs",
       "classification": "Recommended",
-      "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
+      "tier_reason": "a run started and listed tools, but it did not record which artifact it launched",
       "trust": "verified",
-      "license": "MIT",
-      "health_score": 75,
-      "est_tools_count": 9,
-      "install_cmd": "uvx mcp-server-git==2026.1.14",
-      "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/git",
+      "license": "Apache-2.0",
+      "health_score": 60,
+      "est_tools_count": null,
+      "install_cmd": "npx -y @cyanheads/git-mcp-server@2.15.1",
+      "source_url": "https://github.com/cyanheads/git-mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
+        },
+        "signature": {
+          "status": "verified",
+          "checked_at": "2026-12-05"
+        },
+        "provenance": {
+          "status": "absent",
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
-          "status": "unverified",
-          "checked_at": "2026-10-01"
+          "status": "verified",
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
-        "status": "fail",
-        "tools": null,
+        "status": "pass",
+        "tools": 28,
         "checked_at": "2026-09-17"
       }
     },
@@ -4970,38 +4970,38 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 74.77,
+      "health_score": 55.05,
       "est_tools_count": null,
       "install_cmd": "npx -y @nexus2520/bitbucket-mcp-server@2.1.0",
       "source_url": "https://github.com/pdogra1299/bitbucket-mcp-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -5017,38 +5017,38 @@
       "tier_reason": "did not complete a handshake in a clean sandbox (CRASH, exit 1)",
       "trust": "verified",
       "license": "MIT",
-      "health_score": 58.13,
+      "health_score": 48.26,
       "est_tools_count": null,
       "install_cmd": "npx -y @yoda.digital/gitlab-mcp-server@0.9.1",
       "source_url": "https://github.com/yoda-digital/mcp-gitlab-server",
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -5071,31 +5071,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "bound",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "unlisted",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
@@ -5118,31 +5118,31 @@
       "evidence": {
         "availability": {
           "status": "present",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "artifact": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "signature": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "provenance": {
           "status": "absent",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "source_binding": {
           "status": "verified",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "registry": {
           "status": "listed",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         },
         "advisories": {
           "status": "clean",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-05"
         }
       },
       "smoke": {
